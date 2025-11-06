@@ -1,0 +1,5 @@
+{
+  "name": "AI Product Photo Editor",
+  "description": "Clean up product photos, remove backgrounds, and apply edits simply by typing instructions. This app uses Gemini to edit your images based on text prompts.",
+  "requestFramePermissions": []
+}
